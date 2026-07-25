@@ -1,0 +1,11 @@
+import webbrowser
+
+# الرقم المطلوب بصيغة دولية بدون علامة +
+phone_number = "249116286200"
+
+# إنشاء رابط المحادثة
+url = f"https://wa.me/{phone_number}"
+
+# فتح الرابط في المتصفح
+print("جاري فتح المحادثة على الواتساب...")
+webbrowser.open(url)
